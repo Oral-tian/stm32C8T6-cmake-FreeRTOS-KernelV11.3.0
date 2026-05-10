@@ -1,0 +1,56 @@
+[
+{
+  "directory": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/portable/GCC/ARM_CM3 -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Include -g -mcpu=cortex-m3 -mthumb -o CMakeFiles\\blink.dir\\Core\\Src\\main.c.obj -c D:\\embedded_projects\\stm32C8T6-cmake-freeRTOS\\Core\\Src\\main.c",
+  "file": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/Core/Src/main.c",
+  "output": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build/CMakeFiles/blink.dir/Core/Src/main.c.obj"
+},
+{
+  "directory": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build",
+  "command": "\"D:\\Program Files\\ARM\\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe\" -DSTM32F103xB -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/portable/GCC/ARM_CM3 -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Include -g -mcpu=cortex-m3 -mthumb -o CMakeFiles\\blink.dir\\Core\\Startup\\startup_stm32f103xb.s.obj -c D:\\embedded_projects\\stm32C8T6-cmake-freeRTOS\\Core\\Startup\\startup_stm32f103xb.s",
+  "file": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/Core/Startup/startup_stm32f103xb.s",
+  "output": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build/CMakeFiles/blink.dir/Core/Startup/startup_stm32f103xb.s.obj"
+},
+{
+  "directory": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/portable/GCC/ARM_CM3 -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Include -g -mcpu=cortex-m3 -mthumb -o CMakeFiles\\blink.dir\\Core\\Src\\system_stm32f1xx.c.obj -c D:\\embedded_projects\\stm32C8T6-cmake-freeRTOS\\Core\\Src\\system_stm32f1xx.c",
+  "file": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/Core/Src/system_stm32f1xx.c",
+  "output": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build/CMakeFiles/blink.dir/Core/Src/system_stm32f1xx.c.obj"
+},
+{
+  "directory": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/portable/GCC/ARM_CM3 -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Include -g -mcpu=cortex-m3 -mthumb -o CMakeFiles\\blink.dir\\freeRTOS\\Source\\tasks.c.obj -c D:\\embedded_projects\\stm32C8T6-cmake-freeRTOS\\freeRTOS\\Source\\tasks.c",
+  "file": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/Source/tasks.c",
+  "output": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build/CMakeFiles/blink.dir/freeRTOS/Source/tasks.c.obj"
+},
+{
+  "directory": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/portable/GCC/ARM_CM3 -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Include -g -mcpu=cortex-m3 -mthumb -o CMakeFiles\\blink.dir\\freeRTOS\\Source\\list.c.obj -c D:\\embedded_projects\\stm32C8T6-cmake-freeRTOS\\freeRTOS\\Source\\list.c",
+  "file": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/Source/list.c",
+  "output": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build/CMakeFiles/blink.dir/freeRTOS/Source/list.c.obj"
+},
+{
+  "directory": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/portable/GCC/ARM_CM3 -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Include -g -mcpu=cortex-m3 -mthumb -o CMakeFiles\\blink.dir\\freeRTOS\\Source\\queue.c.obj -c D:\\embedded_projects\\stm32C8T6-cmake-freeRTOS\\freeRTOS\\Source\\queue.c",
+  "file": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/Source/queue.c",
+  "output": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build/CMakeFiles/blink.dir/freeRTOS/Source/queue.c.obj"
+},
+{
+  "directory": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/portable/GCC/ARM_CM3 -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Include -g -mcpu=cortex-m3 -mthumb -o CMakeFiles\\blink.dir\\freeRTOS\\Source\\timers.c.obj -c D:\\embedded_projects\\stm32C8T6-cmake-freeRTOS\\freeRTOS\\Source\\timers.c",
+  "file": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/Source/timers.c",
+  "output": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build/CMakeFiles/blink.dir/freeRTOS/Source/timers.c.obj"
+},
+{
+  "directory": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/portable/GCC/ARM_CM3 -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Include -g -mcpu=cortex-m3 -mthumb -o CMakeFiles\\blink.dir\\freeRTOS\\portable\\GCC\\ARM_CM3\\port.c.obj -c D:\\embedded_projects\\stm32C8T6-cmake-freeRTOS\\freeRTOS\\portable\\GCC\\ARM_CM3\\port.c",
+  "file": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/portable/GCC/ARM_CM3/port.c",
+  "output": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build/CMakeFiles/blink.dir/freeRTOS/portable/GCC/ARM_CM3/port.c.obj"
+},
+{
+  "directory": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/portable/GCC/ARM_CM3 -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/embedded_projects/stm32C8T6-cmake-freeRTOS/Drivers/CMSIS/Include -g -mcpu=cortex-m3 -mthumb -o CMakeFiles\\blink.dir\\freeRTOS\\portable\\MemMang\\heap_4.c.obj -c D:\\embedded_projects\\stm32C8T6-cmake-freeRTOS\\freeRTOS\\portable\\MemMang\\heap_4.c",
+  "file": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/freeRTOS/portable/MemMang/heap_4.c",
+  "output": "D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build/CMakeFiles/blink.dir/freeRTOS/portable/MemMang/heap_4.c.obj"
+}
+]

@@ -1,0 +1,35 @@
+/* 定义内存区域，@变量名@ 是占位符，由CMake在配置时替换 */
+MEMORY
+{
+    FLASH (rx)  : ORIGIN = 0x08000000, LENGTH = @STM32_FLASH_SIZE@
+    RAM   (rwx) : ORIGIN = 0x20000000, LENGTH = @STM32_RAM_SIZE@
+}
+
+/* 入口点 */
+ENTRY(Reset_Handler)
+
+/* 定义各个段的放置规则 */
+SECTIONS
+{
+    /* 中断向量表必须放在Flash开头 */
+    .isr_vector : {
+        KEEP(*(.isr_vector))
+    } > FLASH
+
+    /* 代码和只读数据 */
+    .text : {
+        *(.text*)
+        *(.rodata*)
+    } > FLASH
+
+    /* 已初始化的数据（初始值存在Flash，运行时复制到RAM） */
+    .data : {
+        *(.data*)
+    } > RAM AT > FLASH
+
+    /* 未初始化的数据（启动时由启动文件清零） */
+    .bss : {
+        *(.bss*)
+        *(COMMON)
+    } > RAM
+}

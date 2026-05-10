@@ -1,0 +1,3 @@
+D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build/CMakeFiles/blink.dir
+D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build/CMakeFiles/edit_cache.dir
+D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build/CMakeFiles/rebuild_cache.dir

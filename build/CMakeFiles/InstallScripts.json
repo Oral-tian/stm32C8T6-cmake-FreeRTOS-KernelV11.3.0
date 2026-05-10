@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/embedded_projects/stm32C8T6-cmake-freeRTOS/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

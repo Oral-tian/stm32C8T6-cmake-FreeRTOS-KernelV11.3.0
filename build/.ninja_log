@@ -1,0 +1,12 @@
+# ninja log v6
+29	117	7986336034291848	CMakeFiles/blink.dir/Core/Startup/startup_stm32f103xb.s.obj	74703314a7511b3f
+61	227	7986336034611597	CMakeFiles/blink.dir/freeRTOS/Source/timers.c.obj	1c83592d5ffc8f6b
+21	173	7986336034210551	CMakeFiles/blink.dir/Core/Src/main.c.obj	72a8001cab5462c6
+48	228	7986336034482288	CMakeFiles/blink.dir/freeRTOS/Source/list.c.obj	7632275f443e4eba
+68	237	7986336034684246	CMakeFiles/blink.dir/freeRTOS/portable/GCC/ARM_CM3/port.c.obj	7f5a39bf1459f2ae
+76	274	7986336034757224	CMakeFiles/blink.dir/freeRTOS/portable/MemMang/heap_4.c.obj	8524e25f803af6f0
+54	307	7986336034541629	CMakeFiles/blink.dir/freeRTOS/Source/queue.c.obj	efdca13a57d5f870
+41	365	7986336034402611	CMakeFiles/blink.dir/freeRTOS/Source/tasks.c.obj	2d588a569aea097c
+35	227	7986336034341663	CMakeFiles/blink.dir/Core/Src/system_stm32f1xx.c.obj	3ab6abe0d8987781
+365	481	7986336037651391	blink	d4e1cf7c04a7365
+23	439	7986344448758472	blink.elf	c0b4531387e83279
